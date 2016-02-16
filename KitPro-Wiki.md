@@ -19,7 +19,7 @@ kit.pro :
 kitpro.donator
     default : Op
 
-This wiki was make by : Jorti1boombox
+This wiki was make by : Jorti1
 and has NOT ask for permission
 to make this wiki!
 
